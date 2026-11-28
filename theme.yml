@@ -2,6 +2,10 @@ font:
   family: HiraginoSans-W6
   size: 3
   color: "#231916"
+  nested:
+    family: HiraginoSans-W3
+    size: 2
+    color: "#6B605C"
 
 title:
   family: HiraginoSans-W6
@@ -10,6 +14,10 @@ title:
 
 bullet:
   text: "🍖 "
+  image: images/bullet.png
+  nested:
+    text: "– "
+    color: "#6B605C"
 
 code:
   family: Menlo
@@ -28,15 +36,23 @@ layouts:
     - {name: title,   x: 9.5%, y: 12%, width: 84%, height: 8%}
     - {name: content, x: 11%,  y: 24%, width: 87%, height: 64%}
   cover:
-    - {name: title,   x: 36%, y: 38%, width: 64%, height: 24%}
-    - {name: speaker, x: 36%, y: 64%, width: 64%, height: 4%, size: 2}
-    - {name: account, x: 36%, y: 70%, width: 64%, height: 4%, size: 2, family: HiraginoSans-W3, color: "#6B605C"}
+    background: {image: images/title.png}
+    slots:
+      - {name: title,   x: 36%, y: 38%, width: 64%, height: 24%}
+      - {name: speaker, x: 36%, y: 64%, width: 64%, height: 4%, size: 2}
+      - {name: account, x: 36%, y: 70%, width: 64%, height: 4%, size: 2, family: HiraginoSans-W3, color: "#6B605C"}
   section:
-    - {name: title, x: 5%, y: 38%, width: 88%, height: 10%, size: 5}
-    - {name: lead,  x: 5%, y: 50%, width: 88%, height: 4%,  size: 2, family: HiraginoSans-W3, color: "#6B605C"}
+    background: {image: images/section.png}
+    slots:
+      - {name: title, x: 5%, y: 38%, width: 88%, height: 10%, size: 5}
+      - {name: lead,  x: 5%, y: 50%, width: 88%, height: 4%,  size: 2, family: HiraginoSans-W3, color: "#6B605C"}
   message:
-    - {name: title, x: center, y: 34%, width: 100%, height: 24%, size: 6}
-    - {name: note,  x: center, y: 60%, width: 100%, height: 4%,  size: 2, family: HiraginoSans-W3, color: "#6B605C"}
+    background: {image: images/message.png}
+    slots:
+      - {name: title, x: center, y: 34%, width: 100%, height: 24%, size: 6}
+      - {name: note,  x: center, y: 60%, width: 100%, height: 4%,  size: 2, family: HiraginoSans-W3, color: "#6B605C"}
   thanks:
-    - {name: title,   x: center, y: 64%, width: 100%, height: 10%, size: 5}
-    - {name: account, x: center, y: 72%, width: 100%, height: 4%,  size: 2, color: "#00ACD5"}
+    background: {image: images/thanks.png}
+    slots:
+      - {name: title,   x: center, y: 64%, width: 100%, height: 10%, size: 5}
+      - {name: account, x: center, y: 72%, width: 100%, height: 4%,  size: 2, color: "#00ACD5"}
