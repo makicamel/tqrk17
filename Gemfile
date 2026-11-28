@@ -1,3 +1,3 @@
 source 'https://rubygems.org'
 
-gem 'przn'
+gem 'przn', github: 'amatsuda/przn'

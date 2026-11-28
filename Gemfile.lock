@@ -1,3 +1,12 @@
+GIT
+  remote: https://github.com/amatsuda/przn.git
+  revision: ba782f0dfe29116a7ba09a76759e71511bcc1ee8
+  specs:
+    przn (0.6.1)
+      hexapdf
+      prawn
+      rouge
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -16,10 +25,6 @@ GEM
       matrix (~> 0.4)
       pdf-core (~> 0.10.0)
       ttfunk (~> 1.8)
-    przn (0.6.1)
-      hexapdf
-      prawn
-      rouge
     rouge (5.1.0)
       strscan (~> 3.1)
     strscan (3.1.8)
@@ -31,7 +36,7 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
-  przn
+  przn!
 
 CHECKSUMS
   bigdecimal (3.3.1) sha256=eaa01e228be54c4f9f53bf3cc34fe3d5e845c31963e7fcc5bedb05a4e7d52218
@@ -43,7 +48,7 @@ CHECKSUMS
   openssl (4.0.2) sha256=1037ad2868ae58df9ad917891c0c0f9815a1172f6846d4bcdd508e4c2ee747c2
   pdf-core (0.10.0) sha256=0a5d101e2063c01e3f941e1ee47cbb97f1adfc1395b58372f4f65f1300f3ce91
   prawn (2.5.0) sha256=f4e20e3b4f30bf5b9ae37dad15eb421831594553aa930b2391b0fa0a99c43cb6
-  przn (0.6.1) sha256=7b321e39718f20cfc0b5dd6ae0aa3dbdfb8ee0c096f198e46f39259472f7cd8e
+  przn (0.6.1)
   rouge (5.1.0) sha256=b77c632842ab7f5147940212f0345808cccfbce864fd5b631d7d12a35ac85452
   strscan (3.1.8) sha256=aae2db611a225559f21ffbb71765c9a4e60fd262534a9ea84f4f11c7f32f679e
   ttfunk (1.8.0) sha256=a7cbc7e489cc46e979dde04d34b5b9e4f5c8f1ee5fc6b1a7be39b829919d20ca
