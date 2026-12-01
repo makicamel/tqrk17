@@ -1,11 +1,10 @@
 font:
-  family: HiraginoSans-W6
+  family: HiraginoSans-W4
   size: 3
   color: "#231916"
   nested:
     family: HiraginoSans-W3
     size: 2
-    color: "#6B605C"
 
 title:
   family: HiraginoSans-W6
@@ -34,13 +33,13 @@ counter:
 layouts:
   default:
     - {name: title,   x: 9.5%, y: 12%, width: 84%, height: 8%}
-    - {name: content, x: 11%,  y: 24%, width: 87%, height: 64%}
+    - {name: content, x: 6%,  y: 24%, width: 98%, height: 64%}
   cover:
     background: {image: images/title.png}
     slots:
-      - {name: title,   x: 36%, y: 38%, width: 64%, height: 24%}
+      - {name: title,   x: 36%, y: 32%, width: 64%, height: 24%}
       - {name: speaker, x: 36%, y: 64%, width: 64%, height: 4%, size: 2}
-      - {name: account, x: 36%, y: 70%, width: 64%, height: 4%, size: 2, family: HiraginoSans-W3, color: "#6B605C"}
+      - {name: account, x: 36%, y: 70%, width: 64%, height: 4%, size: 2, family: HiraginoSans-W3}
   section:
     background: {image: images/section.png}
     slots:
